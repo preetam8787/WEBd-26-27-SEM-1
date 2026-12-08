@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>ABES Student ID Card</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #eeeeee;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.id-card {
+    width: 340px;
+    min-height: 520px;
+    background: white;
+    border: 7px solid #171717;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+.college-name {
+    color: #792b2b;
+    font-size: 34px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.logo {
+    color: #a12e2e;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.college-details {
+    color: #702525;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.student-photo {
+    width: 145px;
+    height: 170px;
+    object-fit: cover;
+    border: 2px solid #333;
+    margin-top: 12px;
+}
+
+.student-name { 
+    font-size: 19px;
+    font-weight: bold;
+    margin: 8px 0 4px;
+}
+
+.course {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+hr {
+    border: 1px solid black;
+}
+
+.details {
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 12px;
+}
+
+.barcode {
+    font-family: monospace;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.registrar {
+    text-align: right;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="id-card">
+
+    <div class="logo"></div>
+
+    <div class="college-name">
+        ABES
+    </div>
+
+    <div class="college-details">
+        Engineering College<br>
+        Estd. 2000<br>
+        College Code 032
+    </div>
+
+    <img src="C:\Users\HP\OneDrive\Pictures\PHOTO.jpeg"
+         class="student-photo"
+         alt="Student Photo">
+
+    <div class="student-name">
+        PREETAM KUSHWAHA
+    </div>
+
+    <div class="course">
+        B.TECH (ECE)
+    </div>
+
+    <hr>
+
+    <div class="details">
+        Admission No. : 2026B03110099<br>
+        DOB : 26-07-2007<br>
+        Blood Group : B+<br>
+        Hostel : No<br>
+        Valid Till : 31.07.2030
+    </div>
+
+    <div class="barcode">
+        ||||||||||||||||||||||||||||||
+    </div>
+
+    <div class="registrar">
+        Registrar
+    </div>
+
+</div>
+
+</body>
+</html>
